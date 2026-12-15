@@ -244,6 +244,7 @@
   display: flex;
   align-items: center;
   gap: 7px;
+  white-space: nowrap;
 }
 
 .generation {
@@ -393,6 +394,7 @@
 }
 
 .stageStory {
+  align-self: stretch;
   max-width: 280px;
   margin: 0;
   color: var(--foreground);

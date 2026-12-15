@@ -141,6 +141,7 @@
 
 .tag {
   align-self: flex-start;
+  white-space: nowrap;
   padding: 3px 10px;
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 12%, transparent);

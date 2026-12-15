@@ -207,6 +207,7 @@
 .bridgePill {
   padding: 5px 18px;
   flex-shrink: 0;
+  white-space: nowrap;
   border: 1px solid color-mix(in srgb, var(--purple) 50%, var(--border));
   border-radius: 999px;
   background: color-mix(in srgb, var(--purple) 9%, var(--card));

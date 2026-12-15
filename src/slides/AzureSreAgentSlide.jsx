@@ -29,7 +29,7 @@ export default function AzureSreAgentSlide({ index }) {
       <div className={`${styles.body} content-frame content-gutter`}>
         <header className={styles.header}>
           <img src={sreAgentLogo} alt="Azure SRE Agent logo" className={styles.logo} />
-          <div>
+          <div className={styles.headerText}>
             <Editable as="span" id="azureSreAgent.eyebrow" className={styles.eyebrow}>
               sre.azure.com
             </Editable>

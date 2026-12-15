@@ -75,6 +75,7 @@
 .tracker li {
   display: flex;
   align-items: center;
+  white-space: nowrap;
   gap: 7px;
   padding: 5px 12px 5px 6px;
   border: 1px solid var(--border);
@@ -271,6 +272,7 @@
 
 .feedbackTargets span {
   padding: 4px 12px;
+  white-space: nowrap;
   border: 1px solid var(--border);
   border-radius: 999px;
   background: var(--card);

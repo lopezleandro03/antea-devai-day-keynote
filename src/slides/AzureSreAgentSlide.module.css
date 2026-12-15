@@ -48,6 +48,11 @@
   gap: 22px;
 }
 
+.headerText {
+  flex: 1;
+  min-width: 0;
+}
+
 .logo {
   width: 84px;
   height: 84px;

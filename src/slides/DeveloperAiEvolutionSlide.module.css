@@ -127,6 +127,7 @@
 }
 
 .nowBadge {
+  white-space: nowrap;
   padding: 3px 8px;
   border-radius: 999px;
   background: var(--accent);

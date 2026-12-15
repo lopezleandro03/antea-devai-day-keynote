@@ -34,11 +34,23 @@
   background: var(--brand-orange);
 }
 
+/* The export clone enables kerning in Chrome. Measure with the same setting. */
+:global(html[data-export-mode="capture"] .deck[data-project-id="antea-group-keynote"] .slide) {
+  font-kerning: normal;
+}
+
+/* BottomBar is the last authored child on every slide, including Thank You. */
+:global(.deck[data-project-id="antea-group-keynote"] .slide > :nth-last-child(1 of :not(.slide-overflow-warn)) > span) {
+  flex: 1;
+  white-space: nowrap;
+}
+
 .cover :global(.content-frame) {
   position: relative;
   min-height: 100%;
   display: flex;
   align-items: center;
+  gap: 24px;
 }
 
 .orb1 {
@@ -60,6 +72,7 @@
 .content {
   position: relative;
   z-index: 10;
+  min-width: 0;
   max-width: 700px;
 }
 
@@ -125,7 +138,9 @@
 }
 
 .meta {
-  display: inline-flex;
+  display: grid;
+  width: min(100%, 470px);
+  grid-template-columns: minmax(0, 1fr) 1px auto;
   align-items: center;
   gap: 24px;
   padding: 14px 28px;
@@ -163,12 +178,14 @@
 
 .metaRole {
   font-size: 12px;
+  line-height: 1.4;
   color: var(--muted-foreground);
 }
 
 .logos {
   position: relative;
   z-index: 10;
+  flex-shrink: 0;
   margin-left: auto;
   display: flex;
   flex-direction: column;

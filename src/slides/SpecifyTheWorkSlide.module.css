@@ -75,6 +75,7 @@
 .tracker li {
   display: flex;
   align-items: center;
+  white-space: nowrap;
   gap: 7px;
   padding: 5px 12px 5px 6px;
   border: 1px solid var(--border);
@@ -262,6 +263,7 @@
 
 .result {
   align-self: flex-start;
+  white-space: nowrap;
   padding: 4px 10px;
   border-radius: 999px;
   font-size: 11px;

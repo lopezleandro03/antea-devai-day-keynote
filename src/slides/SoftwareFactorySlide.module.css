@@ -60,6 +60,7 @@
 .shiftFrom,
 .shiftTo {
   margin: 0;
+  align-self: stretch;
   font-size: clamp(36px, 4vw, 56px);
   letter-spacing: -0.045em;
   line-height: 1.04;
